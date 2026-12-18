@@ -1,10 +1,14 @@
-# Work In Progress (Mainly AI Generated)
-
-Tests were copied from the IntervalTree package and are passing, but still use with caution.
-
 # Manzanita
 
+[![CI](https://github.com/pgarrett-scripps/manzanita/actions/workflows/ci.yml/badge.svg)](https://github.com/pgarrett-scripps/manzanita/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/manzanita.svg)](https://pypi.org/project/manzanita/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A high-performance interval tree library implemented in Rust with Python bindings via [PyO3](https://pyo3.rs/). Drop-in alternative to [intervaltree](https://github.com/chaimleib/intervaltree) with significantly better performance.
+
+Built for [ExclusionMs](https://github.com/pgarrett-scripps/ExclusionMs).
+
+> **Note:** Work in progress, mostly AI-generated. The intervaltree test suite was ported and passes, but use with caution.
 
 ## Installation
 
