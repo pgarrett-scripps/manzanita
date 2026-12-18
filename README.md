@@ -215,4 +215,6 @@ Results will vary by machine. Run `python benchmarks/bench.py` to reproduce.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
+
+The compatibility tests in `tests/intervaltree_compat/` are adapted from [chaimleib/intervaltree](https://github.com/chaimleib/intervaltree) and stay under the Apache License 2.0. See [`tests/intervaltree_compat/NOTICE`](tests/intervaltree_compat/NOTICE) and [`tests/intervaltree_compat/LICENSE`](tests/intervaltree_compat/LICENSE).

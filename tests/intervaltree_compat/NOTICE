@@ -1,0 +1,8 @@
+Tests in this directory are adapted from chaimleib/intervaltree
+(https://github.com/chaimleib/intervaltree),
+Copyright Chaim Leib Halbert and Konstantin Tretyakov,
+licensed under the Apache License, Version 2.0 (see LICENSE in this directory).
+
+They were modified to test manzanita's API compatibility with intervaltree.
+The rest of manzanita is licensed under the MIT License (see the LICENSE file
+at the repository root).
